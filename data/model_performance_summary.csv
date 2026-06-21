@@ -1,0 +1,9 @@
+model_type,model,metric,value,notes
+Regression,Linear Regression,R2,0.923,Transparent baseline; CV R2 = 0.929.
+Regression,Ridge Regression,R2,0.927,Best regularized linear model.
+Regression,Decision Tree,R2,0.964,Strong nonlinear model with max_depth=4.
+Regression,Random Forest,R2,0.98,Best overall regression performance.
+Classification,Logistic Regression,Accuracy,0.604,Moderate baseline; linear boundary underfits.
+Classification,Decision Tree,Accuracy,0.823,Strong interpretable classifier.
+Classification,Random Forest,Accuracy,0.927,Best overall classifier.
+Forecasting,"ARIMA(1,1,1)",2029 forecast jobs,76146.0,Directional statewide forecast; only 5 annual observations.
